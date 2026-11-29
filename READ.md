@@ -1,4 +1,4 @@
-# devops practice
+## devops practice
 
 
 this is my first git and git hub project
@@ -11,3 +11,6 @@ this is my first git and git hub project
 - CI/CD
 - Docker
 
+## My Goal
+
+- I am learning devops with AI integration
