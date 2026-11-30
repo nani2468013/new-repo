@@ -14,3 +14,11 @@ this is my first git and git hub project
 ## My Goal
 
 - I am learning devops with AI integration
+
+# Tools i am learning
+
+- Git
+- Linux
+- Jenkins
+- Docker
+
