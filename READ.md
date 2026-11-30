@@ -22,4 +22,5 @@ this is my first git and git hub project
 - Jenkins
 - Docker
 
-conflict practice: original
+conflict practice: feature branch version
+
